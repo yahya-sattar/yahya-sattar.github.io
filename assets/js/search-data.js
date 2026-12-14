@@ -510,6 +510,9 @@ ninja.data = [{
           section: "News",},{id: "news-new-preprint-performance-gaps-between-open-loop-certainty-equivalent-and-optimal-control-under-action-dependent-observations-joint-work-with-l-zhang-s-choi-y-jedra-s-dean-and-m-fazel-is-now-available-online-paper",
           title: '[ New Preprint! ] “Performance Gaps Between Open-Loop, Certainty-Equivalent, and Optimal Control Under...',
           description: "",
+          section: "News",},{id: "news-new-presenting-a-poster-on-learning-dynamics-and-world-models-for-prediction-planning-and-control-at-cdc-2026-poster",
+          title: '[ New! ] Presenting a poster on “Learning Dynamics and World Models for...',
+          description: "",
           section: "News",},{
         id: 'social-cv',
         title: 'CV',
