@@ -103,8 +103,8 @@
   ],
   "publications": [
     {
-      "name": "Extracting Algorithms in Pre-trained LLMs: A Case on Hidden Markov Models",
-      "publisher": "In submission to the 15th International Conference on Learning Representations (ICLR 2027)",
+      "name": "What Algorithms Do Pre-trained LLMs Use for HMM Prediction?",
+      "publisher": "The 15th International Conference on Learning Representations (ICLR 2027)",
       "releaseDate": "2027",
       "url": "https://arxiv.org/pdf/2607.22646",
       "summary": "Y. Dai, Z. Gao, <span style=\"font-weight: 700; text-decoration: underline\">Y. Sattar</span>, J.J. Sun, S. Dean"
