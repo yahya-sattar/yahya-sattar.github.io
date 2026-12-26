@@ -516,6 +516,9 @@ ninja.data = [{
           section: "News",},{id: "news-new-presenting-a-poster-on-learning-dynamics-and-world-models-for-prediction-planning-and-control-at-cdc-2026-poster",
           title: '[ New! ] Presenting a poster on “Learning Dynamics and World Models for...',
           description: "",
+          section: "News",},{id: "news-new-what-algorithms-do-pre-trained-llms-use-for-hmm-prediction-joint-work-with-y-dai-z-gao-j-j-sun-and-s-dean-is-accepted-to-iclr-2027-paper",
+          title: '[ New! ] “What Algorithms Do Pre-trained LLMs Use for HMM Prediction?” joint...',
+          description: "",
           section: "News",},{
         id: 'social-cv',
         title: 'CV',
